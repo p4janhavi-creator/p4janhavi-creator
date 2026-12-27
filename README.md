@@ -1,118 +1,86 @@
- <h1 align="center">
-  Hey <img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/f5d2d866-d25c-4873-8d82-425d2c62fc2e" height="32" /> I'm Janhavi Patil
-</h1>
 
-<p align="center">   <em>AI & Data Science Student | Full-Stack Developer | AI Enthusiast</em> </p>
+<h1 align="center">Hey <img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/f5d2d866-d25c-4873-8d82-425d2c62fc2e" height="30px" width="30px"> I'm Janhavi Patil</h1>
 
-<p align="center">   <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Animated Developer Banner" width="100%" /> </p>
+<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
-💫 About Me
+## 📌 About Me
 
-🎓 Engineering student specializing in Artificial Intelligence & Data Science.
+- 🎓 BE student specializing in Artificial Intelligence & Data Science.
+- 💻 Full-stack developer interested in building intelligent, scalable and user-focused applications.
+- 🧠 Exploring AI/ML, backend development, recommendation systems and software engineering.
+- 🚀 Building projects that combine practical problem-solving with modern technology.
+- 🎨 Design Lead at my college Tech Club, passionate about UI/UX and creative development.
+- 🌱 Constantly learning, experimenting and turning ideas into working products.
 
-💻 Passionate about building full-stack applications and intelligent systems.
+## 🚀 Featured Projects
 
-🧠 Exploring AI, machine learning, backend engineering and system design.
+| Project | Description |
+|---|---|
+| [Orbit Startup Coach](https://github.com/p4janhavi-creator/orbit_startup_coach) | AI-powered startup coaching platform |
+| [Raggy](https://github.com/p4janhavi-creator/Raggy) | Intelligent recommendation and matching platform |
+| [AUREL Estates](https://github.com/p4janhavi-creator/Aurel) | Creative real estate website with interactive GSAP animations |
+| [Smart Deadline Optimizer](https://github.com/p4janhavi-creator/Smart-Deadline-Optimizer) | Smart task scheduling and deadline optimization |
+| [F1 Race Replay](https://github.com/p4janhavi-creator/F1-Race-Replay) | Formula 1 race telemetry and replay visualization |
 
-🚀 I enjoy turning complex ideas into practical, user-focused products.
-
-🎨 Interested in creative UI/UX, interactive experiences and frontend animations.
-
-🌱 Always learning, experimenting and building something new.
-
-🚀 Featured Projects
-
-Project
-
-Description
-
-Technologies
-
-Orbit Startup Coach
-
-AI-powered startup coaching platform
-
-React, FastAPI, PostgreSQL, Ollama
-
-Raggy
-
-Intelligent recommendation platform
-
-Python, FastAPI, React, PostgreSQL
-
-AUREL Estates
-
-Interactive real estate website
-
-React, GSAP, JavaScript
-
-Smart Deadline Optimizer
-
-Intelligent task scheduling and productivity platform
-
-React, FastAPI, SQLite
-
-F1 Race Replay
-
-Formula 1 telemetry visualization and race replay
-
-Python, FastF1, Matplotlib
-
-📊 GitHub Statistics
-
+## 📊 GitHub Stats & Trophies
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=p4janhavi-creator&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img width="49%" src="https://streak-stats.demolab.com/?user=p4janhavi-creator&theme=tokyonight&hide_border=true" />
+  <img src="https://www.gitskins.com/api/section/stats?username=p4janhavi-creator&theme=github-dark&mode=dark" alt="p4janhavi-creator's GitHub Stats" width="49%" />
+  <img src="https://streak-stats.demolab.com/?user=p4janhavi-creator&theme=nightowl&hide_border=true&cache_seconds=86400" alt="p4janhavi-creator's GitHub Streak" width="49%" />
 </p>
 
 <p align="center">
-  <img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=p4janhavi-creator&layout=compact&theme=tokyonight&hide_border=true" />
+  <img src="https://www.gitskins.com/api/section/stack?username=p4janhavi-creator&theme=github-dark&mode=dark" alt="Top Languages" />
 </p>
-
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=p4janhavi-creator&theme=tokyonight&no-frame=true&row=1&column=6" width="100%" />
+  <img src="https://www.gitskins.com/api/section/stats?username=p4janhavi-creator&theme=github-dark&mode=dark" alt="Janhavi Patil's GitHub Trophies" />
 </p>
-
-🛠️ Languages & Technologies
-
-Programming Languages
-
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,ts,java,cpp" />
+  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=p4janhavi-creator&theme=github-dark&mode=dark" alt="p4janhavi-creator's Activity Graph" />
 </p>
 
-Frontend Development
+## 🛠️ Languages & Tools
 
+> ## Programming Languages
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,vite,gsap" />
+  <img src="https://skillicons.dev/icons?i=python,js,java,cpp" />
 </p>
 
-Backend Development
-
+> ## Frontend
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=fastapi,nodejs,express" />
+  <img src="https://skillicons.dev/icons?i=react,html,css,tailwind,vite,gsap" />
 </p>
 
-Databases & AI
-
+> ## Backend
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,supabase,sklearn" />
+  <img src="https://skillicons.dev/icons?i=fastapi,nodejs" />
 </p>
 
-DevOps & Development Tools
-
+> ## Database
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=docker,git,github,vscode,figma,postman,ollama" />
+  <img src="https://skillicons.dev/icons?i=postgres,supabase,sqlite" />
 </p>
 
-📈 Contribution Activity
+> ## AI & Machine Learning
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,sklearn,ollama" />
+</p>
 
-<p align="center">   <img src="https://github-readme-activity-graph.vercel.app/graph?username=p4janhavi-creator&theme=tokyo-night&hide_border=true" width="100%" /> </p>
+> ## Tools
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=docker,git,github,vscode,figma,postman" />
+</p>
 
-🤝 Connect With Me
+## 🔗 Connect with Me
+<p align="center"><a href="https://www.linkedin.com/in/your-handle" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="mailto:you@example.com" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
 
-<p align="center">   <a href="https://github.com/p4janhavi-creator">     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />   </a>   <a href="https://www.linkedin.com/in/your-handle">     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />   </a> </p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/heatmap?username=p4janhavi-creator&theme=github-dark&mode=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=p4janhavi-creator&theme=github-dark&mode=dark" />
+  <img alt="github-snake" src="https://www.gitskins.com/api/section/heatmap?username=p4janhavi-creator&theme=github-dark&mode=dark" />
+</picture>
 
-<p align="center">   <i>Building, learning and creating — one commit at a time. ✨</i> </p>
+<div align="center">
+  <!---->
+</div>
 
-<p align="center">   <img src="https://komarev.com/ghpvc/?username=p4janhavi-creator&style=flat-square&color=blueviolet" alt="Profile Views" /> </p>
+<p align="center"><sub>Janhavi Patil · <a href="https://www.gitskins.com/readme-generator?template=community-creative-dev-rt3x">creative dev</a> template by <a href="https://www.gitskins.com/creators/himanshu201031">@himanshu201031</a> · generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
